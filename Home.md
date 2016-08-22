@@ -2,7 +2,7 @@ Below is a list of Guides and Tutorials related to Linux System Administration a
 
 ### Zimbra 
 
-[Recuperação de MYSQL do Zimbra em caso de desastres] (https://github.com/richardsonlima/wiki-pt_BR/wiki/asdasd)
+[Recuperação de MYSQL do Zimbra em caso de desastres] (https://github.com/richardsonlima/wiki-pt_BR/wiki/Zimbra-MySQL-Recuperacao)
 ### DevOps 
 
 [What is Devops?](https://github.com/richardsonlima/wiki-pt_BR/wiki/aaaaaa)
