@@ -1,5 +1,3 @@
-Below is a list of Guides and Tutorials related to Linux System Administration and DevOps
-
 ### Zimbra 
 
 [Recuperação de MYSQL do Zimbra em caso de desastres] (https://github.com/richardsonlima/wiki-pt_BR/wiki/Zimbra-MySQL-Recupera%C3%A7%C3%A3o)
