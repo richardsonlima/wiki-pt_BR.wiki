@@ -3,11 +3,18 @@ Below is a list of Guides and Tutorials related to Linux System Administration a
 ### Zimbra 
 
 [Recuperação de MYSQL do Zimbra em caso de desastres] (https://github.com/richardsonlima/wiki-pt_BR/wiki/Zimbra-MySQL-Recupera%C3%A7%C3%A3o)
-### DevOps 
 
-[What is Devops?](https://github.com/richardsonlima/wiki-pt_BR/wiki/aaaaaa)
+### OpenBSD System Administration Tutorials
 
-[DevOps Interview Questions](https://github.com/richardsonlima/wiki-pt_BR/wiki/saaaa)
+[What is OpenBSD?](https://github.com/richardsonlima/wiki-pt_BR/wiki/aaaaaa)
+
+[OpenBSD tricks](https://github.com/richardsonlima/wiki-pt_BR/wiki/saaaa)
+
+### FreeBSD System Administration Tutorials
+
+[What is FreeBSD?](https://github.com/richardsonlima/wiki-pt_BR/wiki/aaaaaa)
+
+[FreeBSD tricks](https://github.com/richardsonlima/wiki-pt_BR/wiki/saaaa)
 
 ### Linux System Administration Tutorials
 
