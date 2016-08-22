@@ -10,7 +10,6 @@ source ~/bin/zmshutil ; zmsetvars
 Caso algum banco de dados (mboxgroup) esteja corrompido no mysql, descobrir quais contas estão em um determinado mboxgroup
 
 Altere o valor "22" para o grupo desejado, e execute o comando como usuário Zimbra:
------
 
 ``` bash
 mysql -e "select comment from zimbra.mailbox where group_id='22'"
