@@ -97,7 +97,10 @@ Como root:
 /etc/init.d/zimbra start
 ```
 
-### 
+Fontes:
+-----
 http://wiki.zimbra.com/wiki/Mysql_Crash_Recovery
+
 http://www.zimbra.com/forums/administrators/62221-mysql-crash-stack-trace-corrupt-backup.html
+
 https://wiki.hackstore.com.br/Recupera%C3%A7%C3%A3o_de_MYSQL_do_Zimbra_em_caso_de_desastres
